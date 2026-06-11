@@ -21,7 +21,8 @@ Free SOC 2 compliance checker included with the SOC 2 Readiness Kit.
 5. Click **Add New Project** → import `soc2-readiness-tool`
 6. Click **Deploy** — Vite/React is auto-detected
 7. Your tool is live at: `https://soc2-readiness-tool.vercel.app`
-
+SOC 2 Readiness Tool:
+https://soc2-readiness-tool.vercel.app
 ### Option B: Vercel CLI
 
 ```bash
