@@ -1,8 +1,8 @@
 import SOC2Tools from './SOC2Tools.jsx'
 
 // ── Replace with your actual Etsy listing URLs before deploying ──────────────
-const ETSY_FULL_KIT_URL    = "https://www.etsy.com/shop/YOUR_SHOP_NAME"
-const ETSY_AUDIT_BUNDLE_URL = "https://www.etsy.com/shop/YOUR_SHOP_NAME"
+const ETSY_FULL_KIT_URL    = "https://www.etsy.com/shop/compliancekitpro.etsy.com"
+const ETSY_AUDIT_BUNDLE_URL = "https://www.etsy.com/shop/compliancekitpro.etsy.com"
 
 function CTABanner() {
   return (
